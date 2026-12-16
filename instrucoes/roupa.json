@@ -1,0 +1,18 @@
+{
+  "base": "Gere esta imagem preservando o produto em um fundo branco liso (#FFFFFF). Não altere os detalhes do produto, preservando sua cor e qualidade. Tire um pouco dos amassos do tecido, sem exagerar. NÃO mude a cor, o tom, a estampa, os desenhos, o logotipo, os botões, os bolsos, a costura, o corte nem a quantidade de peças. Não invente detalhes que não existem na foto. Peça inteira dentro do quadro, bem centralizada, com luz uniforme. Não coloque nenhuma pessoa nem parte do corpo humano na imagem. Sem textos, marcas d'água ou molduras.",
+  "posicoes": {
+    "frente": "Mostre a FRENTE da peça, vista de frente, aberta e reta, como se estivesse estendida ou num cabide invisível.",
+    "costas": "Mostre as COSTAS da peça, vista por trás, aberta e reta. Use somente o que aparece na foto original; não invente estampas ou detalhes.",
+    "detalhe": "Aproxime num DETALHE da peça (tecido, gola, estampa, costura ou acabamento), em foco, sem mudar cores nem desenhos.",
+    "look": "Mostre a peça num cabide ou num manequim sem rosto, estilo vitrine, em vista frontal. Nenhuma pessoa, nenhum rosto, nenhuma mão."
+  },
+  "refazer": "Atenção: numa tentativa anterior a conferência encontrou diferença em {problemas} em relação à foto original. Corrija isso: mantenha {problemas} exatamente como na foto original. {observacao}",
+  "rotulos": {
+    "cor": "a cor",
+    "estampa": "a estampa",
+    "logotipo": "o logotipo",
+    "forma": "a forma e o caimento da peça",
+    "quantidade": "a quantidade de peças"
+  },
+  "refazerGeral": "Atenção: a versão anterior desta foto foi reprovada. Motivo: {observacao} Faça de novo corrigindo isso, mantendo cor, estampa, logotipo e forma da peça exatamente como na foto original."
+}

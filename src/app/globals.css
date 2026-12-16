@@ -1,0 +1,60 @@
+:root {
+  --azul: #00263B;
+  --branco: #FFFFFF;
+  --azul-claro: #E6EBEE;
+  --azul-meio: #5C7684;
+  --verde: #1F7A4D;
+  --ambar: #B26A00;
+  --vermelho: #B3261E;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Barlow, Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  background: var(--branco); color: var(--azul); font-size: 17px; line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+}
+h1, h2, h3, .titulo {
+  font-family: 'Barlow Condensed', Oswald, 'Arial Narrow', sans-serif;
+  text-transform: uppercase; letter-spacing: .02em; margin: 0;
+}
+.topo { background: var(--azul); padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; }
+.topo img { height: 26px; width: auto; display: block; }
+.topo a, .topo button { color: var(--branco); background: none; border: 0; font: inherit; font-size: 15px; text-decoration: underline; cursor: pointer; }
+.pagina { max-width: 640px; margin: 0 auto; padding: 22px 18px 48px; }
+.pagina h1 { font-size: 30px; margin-bottom: 14px; }
+.cartao { border: 1px solid var(--azul-claro); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.cartao strong { font-size: 18px; }
+.cartao small { color: var(--azul-meio); display: block; }
+.botao { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; border: 0; background: var(--azul); color: var(--branco); font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+.botao:disabled { opacity: .45; cursor: not-allowed; }
+.botao.claro { background: var(--branco); color: var(--azul); border: 2px solid var(--azul); }
+.campo { display: block; margin-bottom: 16px; }
+.campo span { display: block; font-size: 15px; margin-bottom: 6px; }
+.campo input { width: 100%; min-height: 48px; padding: 0 14px; font: inherit; color: var(--azul); border: 2px solid var(--azul-meio); border-radius: 10px; background: var(--branco); }
+.campo input:focus { outline: 3px solid var(--azul-meio); outline-offset: 1px; border-color: var(--azul); }
+.erro { color: var(--vermelho); margin: 0 0 14px; font-weight: 600; }
+.selo { font-size: 14px; font-weight: 600; white-space: nowrap; }
+.selo.pronta { color: var(--verde); }
+.selo.processando, .selo.pendente { color: var(--azul-meio); }
+.selo.revisar { color: var(--ambar); }
+.vazio { color: var(--azul-meio); padding: 24px 0; }
+.entrada { min-height: 100vh; background: var(--azul); display: flex; flex-direction: column; justify-content: center; padding: 24px 22px; }
+.entrada img { width: 180px; max-width: 70%; margin: 0 auto 34px; display: block; }
+.entrada form { background: var(--branco); border-radius: 14px; padding: 22px 20px; max-width: 420px; width: 100%; margin: 0 auto; }
+.entrada h1 { font-size: 26px; margin-bottom: 16px; }
+.camera { position: relative; width: 100%; aspect-ratio: 1 / 1; background: #000; border-radius: 12px; overflow: hidden; }
+.camera video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.moldura { position: absolute; inset: 6%; border: 3px dashed var(--branco); border-radius: 8px; box-shadow: 0 0 0 9999px rgba(0, 38, 59, .35); pointer-events: none; }
+.dica { display: flex; gap: 14px; align-items: center; border: 1px solid var(--azul-claro); border-radius: 12px; padding: 10px 14px; margin-bottom: 14px; }
+.dica p { margin: 0; }
+.revisao { border-top: 1px solid var(--azul-claro); padding: 18px 0 8px; }
+.revisao h2 { font-size: 22px; margin-bottom: 8px; }
+.aviso { color: var(--ambar); font-weight: 600; margin: 0 0 12px; }
+.lado-a-lado { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+.lado-a-lado figure { margin: 0; }
+.lado-a-lado img, .sem-imagem { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: var(--branco); border: 1px solid var(--azul-claro); border-radius: 10px; display: block; }
+.sem-imagem { display: flex; align-items: center; justify-content: center; color: var(--azul-meio); font-size: 14px; text-align: center; padding: 8px; }
+.lado-a-lado figcaption { text-align: center; font-size: 14px; color: var(--azul-meio); margin-top: 4px; }
+.acoes { display: grid; gap: 10px; }
+.contagem { color: var(--azul-meio); display: block; font-size: 14px; }
